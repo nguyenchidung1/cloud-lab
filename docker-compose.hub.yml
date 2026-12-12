@@ -7,8 +7,9 @@ services:
     ports:
       - "5000:5000"
     environment:
-      - MONGODB_URI=mongodb+srv://chidungsamsung123_db_user:Dung123456789@cluster0.ryn9pcy.mongodb.net/cloud_lab?retryWrites=true&w=majority
-      - PORT=5000
+      - MONGO_URI=${MONGODB_URI}
+      - MONGODB_URI=${MONGODB_URI}
+      - PORT=${PORT:-5000}
     networks:
       - mern-net
 

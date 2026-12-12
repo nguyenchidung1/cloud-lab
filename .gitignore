@@ -2,6 +2,8 @@
 *.tmp
 bin/
 build/
-*.log
-*.tmp
+dist/
+node_modules/
 .env
+.env.local
+.DS_Store
